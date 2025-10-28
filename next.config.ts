@@ -1,7 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  images: {
+    domains: ["libraseguros.com.ar"], // 👈 Agregá tu dominio acá
+  },
 };
 
 export default nextConfig;
